@@ -1,7 +1,7 @@
-import os
-os.system('cls')
+#!/usr/bin/env python3
 
-def 
+import subprocess
+subprocess.run("cls", shell=True)
 
 print("Scegli un villaggio dove andare:Il villaggio di Ferrum, La città dei maghi, La civiltà delle caverne ")
 villaggio = input("Inserisci il nome del villaggio: ")
@@ -10,33 +10,32 @@ while villaggio not in ["Ferrum", "maghi", "caverne"]:
     villaggio = input("Inserisci il nome del villaggio: ")
 
 if villaggio == "Ferrum":
-    print("Uno dei nani abitanti in quel luogo ti accompagna per il villaggio.")
-    print('Nano: "noi della comunità di Ferrum ti ringraziamo infinitamente per aver scelto noi, le nostre caverne sono infestate da mostri orribili\n comandati da Thorn"')
+    print("\nUno dei nani abitanti in quel luogo ti accompagna per il villaggio.\nNano: \"Noi della comunità di Ferrum ti ringraziamo infinitamente per aver scelto noi, le nostre caverne sono infestate da mostri orribili\ncomandati da Thorn\"")
     print("Vi fermate davanti ad una piazza, ci sono tre negozi: Armaiolo, Meccanico, Pirotecnica ")
     negozio = input("Inserisci il nome del negozio: ")
     while negozio not in ["Armaiolo", "Meccanico", "Pirotecnica"]:
         print("Negozio non valido. Riprova.")
         negozio = input("Inserisci il nome del negozio: ")
+
     if negozio == "Armaiolo":
-      print("\nEntri nel negozio del armaiolo e lo trovi bloccato nella stanza di fusione del ferro con la porta che si sta chiudendo,\n Cosa fai? Tiri la leva bloccando la macchina (1) oppure provi a bloccare la porta (2) ")
+      print("\nEntri nel negozio del armaiolo e lo trovi bloccato nella stanza di fusione del ferro con la porta che si sta chiudendo,\nCosa fai? Tiri la leva bloccando la macchina (1) oppure provi a bloccare la porta (2)")
       S = input("Inserisci la tua scelta: ")
       while S not in ["1", "2"]:
         print("Scelta non valida. Riprova.")
         S = input("Inserisci la tua scelta: ")
-    if S == 1:
+    if S == "1":
         print("La macchina si blocca, il nano esce, ti ringrazia e ti porge una gemma, non ti dice cosa fa ma ti dice solo che sarà utile")
         P = "gemma"
     else: 
-        print("Inserisci un asta di ferro nella porta, la forza di chiususra distrugge la barra di ferro e chiude il nano dentro")
-        print("Missione fallita")
+        print("Inserisci un asta di ferro nella porta, la forza di chiususra distrugge la barra di ferro e chiude il nano dentro\nMissione fallita")
 
     if negozio == "Meccanico":
-      print("\nEntri nel officina del meccanico e lo trovi intento a riparare una vecchia macchina ma non trova un ultimo componente, ti chiede di andarlo a prendere,\n puoi andare a prendere l'ingranaggio e portarglielo (1) oppure prendere un ingranaggio d'oro con scritto di non toccare mentre il meccanico è distratto")
+      print("\nEntri nel officina del meccanico e lo trovi intento a riparare una vecchia macchina ma non trova un ultimo componente, ti chiede di andarlo a prendere,\npuoi andare a prendere l'ingranaggio e portarglielo (1) oppure prendere un ingranaggio d'oro con scritto di non toccare mentre il meccanico è distratto")
       S = input("Inserisci la tua scelta: ")
       while S not in ["1", "2"]:
         print("Scelta non valida. Riprova.")
         S = input("Inserisci la tua scelta: ")
-    if S == 1:
+    if S == "1":
         print("Gli porti l'ingranaggio, ti ringrazia e ti porge dalle sue mani il fatidico ingranaggio d'oro come ringraziamento")
         P = "ingranaggio"
     else: 
@@ -49,7 +48,7 @@ if villaggio == "Ferrum":
       while S not in ["1", "2"]:
             print("Scelta non valida. Riprova.")
             S = input("Inserisci la tua scelta: ")
-    if S == 1:
+    if S == "1":
       print("Gianfranco ti ignora dicendo che un petardo non può accendersi da solo e ti manda a prendere la polvere da sparo, al tuo ritorno non c'è più Gianfranco")
       print("Missione Fallita")
     else:
@@ -115,4 +114,5 @@ if colpiD >= colpiN:
       else:
        print("L'entità è ancora viva")
 
+print("Nuova sfida")
 print("Nuova sfida")
